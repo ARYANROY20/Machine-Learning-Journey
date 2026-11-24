@@ -19,6 +19,7 @@ The sections below reflect what I have organized in the repository so far. I con
 | [9. Memory Management](./9-Memory%20Management/) | Memory allocation, object lifecycle, references, and Python memory awareness |
 | [10. Flask Framework](./10-Flask%20Framework/) | Web application basics with Flask, routing, and API development |
 | [11. Streamlit](./11-Streamlit/) | Interactive dashboards and UI components with Streamlit |
+| [12. Feature Engineering](./12-Feature%20Engineering/) | Missing-value handling, imbalanced data, five-number summaries, box plots, and categorical encoding |
 
 ## Areas I am exploring
 
@@ -26,6 +27,7 @@ The sections below reflect what I have organized in the repository so far. I con
 - Understand the mathematics and theory behind data science and machine learning methods.
 - Explore classical Machine Learning, Deep Learning, and NLP.
 - Learn modern Python application development with Flask and Streamlit.
+- Practice feature engineering techniques for data preparation and model readiness.
 - Understand memory behavior and efficient resource usage in Python.
 - Apply what I learn through exercises, experiments, and end-to-end projects.
 - Document notes, implementations, and project work as I progress.
@@ -92,6 +94,7 @@ Machine-Learning-Journey/
 ├── 9-Memory Management/
 ├── 10-Flask Framework/
 ├── 11-Streamlit/
+├── 12-Feature Engineering/`
 └── venv/
 ```
 
