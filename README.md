@@ -20,6 +20,7 @@ The sections below reflect what I have organized in the repository so far. I con
 | [10. Flask Framework](./10-Flask%20Framework/) | Web application basics with Flask, routing, and API development |
 | [11. Streamlit](./11-Streamlit/) | Interactive dashboards and UI components with Streamlit |
 | [12. Feature Engineering](./12-Feature%20Engineering/) | Missing-value handling, imbalanced data, five-number summaries, box plots, and categorical encoding |
+| [13. Exploratory Data Analysis](./13-EDA/) | EDA, data cleaning, feature exploration, and visual analysis of the Google Play Store, wine quality, and flight price datasets |
 
 ## Areas I am exploring
 
@@ -28,6 +29,8 @@ The sections below reflect what I have organized in the repository so far. I con
 - Explore classical Machine Learning, Deep Learning, and NLP.
 - Learn modern Python application development with Flask and Streamlit.
 - Practice feature engineering techniques for data preparation and model readiness.
+- Explore datasets through cleaning, statistical summaries, visualization, and feature analysis.
+- Practice univariate and multivariate EDA on real-world and tabular datasets.
 - Understand memory behavior and efficient resource usage in Python.
 - Apply what I learn through exercises, experiments, and end-to-end projects.
 - Document notes, implementations, and project work as I progress.
@@ -94,7 +97,8 @@ Machine-Learning-Journey/
 ├── 9-Memory Management/
 ├── 10-Flask Framework/
 ├── 11-Streamlit/
-├── 12-Feature Engineering/`
+├── 12-Feature Engineering/
+├── 13-EDA/
 └── venv/
 ```
 
