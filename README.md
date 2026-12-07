@@ -21,6 +21,7 @@ The sections below reflect what I have organized in the repository so far. I con
 | [11. Streamlit](./11-Streamlit/) | Interactive dashboards and UI components with Streamlit |
 | [12. Feature Engineering](./12-Feature%20Engineering/) | Missing-value handling, imbalanced data, five-number summaries, box plots, and categorical encoding |
 | [13. Exploratory Data Analysis](./13-EDA/) | EDA, data cleaning, feature exploration, and visual analysis of the Google Play Store, wine quality, and flight price datasets |
+| [14. Linear Regression](./14-Linear%20Regression/) | Simple, multiple, and polynomial regression with data visualization, train-test splitting, feature scaling, model evaluation, residual analysis, and OLS summaries |
 
 ## Areas I am exploring
 
@@ -31,6 +32,8 @@ The sections below reflect what I have organized in the repository so far. I con
 - Practice feature engineering techniques for data preparation and model readiness.
 - Explore datasets through cleaning, statistical summaries, visualization, and feature analysis.
 - Practice univariate and multivariate EDA on real-world and tabular datasets.
+- Build and compare simple, multiple, and polynomial regression models.
+- Practice model evaluation, residual analysis, feature scaling, cross-validation, and OLS regression summaries.
 - Understand memory behavior and efficient resource usage in Python.
 - Apply what I learn through exercises, experiments, and end-to-end projects.
 - Document notes, implementations, and project work as I progress.
@@ -99,6 +102,7 @@ Machine-Learning-Journey/
 ├── 11-Streamlit/
 ├── 12-Feature Engineering/
 ├── 13-EDA/
+├── 14-Linear Regression/
 └── venv/
 ```
 
